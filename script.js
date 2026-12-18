@@ -1,14 +1,4 @@
 (function () {
-  var root = document.documentElement;
-  /* theme */
-  var tb = document.getElementById('themeBtn');
-  function paintTheme() { tb.textContent = root.getAttribute('data-theme') === 'light' ? 'Dark' : 'Light'; }
-  paintTheme();
-  tb.addEventListener('click', function () {
-    var n = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-    root.setAttribute('data-theme', n); paintTheme();
-    try { localStorage.setItem('yo-theme', n); } catch (e) { }
-  });
   /* reveal */
   var rv = [].slice.call(document.querySelectorAll('.rv'));
   if ('IntersectionObserver' in window) {

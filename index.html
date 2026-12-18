@@ -1,17 +1,16 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>YO NEXUS — Architectural Portfolio</title>
     <meta name="claude:search"
-        content="Architectural portfolio website for YO NEXUS, an AI technology, research, business and entertainment center inspired by the pyramid and the lotus. Scroll through the concept, design studies, floor plans, elevations, sections and renders, and click any drawing to zoom and pan. Deep teal and cream theme with a light and dark toggle, in the style of a studio portfolio site.">
+        content="Architectural portfolio website for YO NEXUS, an AI technology, research, business and entertainment center inspired by the pyramid and the lotus. Scroll through the concept, design studies, floor plans, elevations, sections and renders, and click any drawing to zoom and pan. Deep teal and cream theme, in the style of a studio portfolio site.">
     <meta name="theme-color" content="#092C30">
     <link rel="stylesheet" href="style.css">
     <script>
         document.documentElement.classList.add('js');
-        try { var t = localStorage.getItem('yo-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) { }
     </script>
 </head>
 
@@ -31,7 +30,6 @@
                 <a href="#concept">Concept</a><a href="#studies">Studies</a><a href="#plans">Plans</a><a
                     href="#elevations">Elevations</a><a href="#sections">Sections</a><a href="#views">Views</a>
             </nav>
-            <button class="tbtn" id="themeBtn" type="button" aria-label="Switch theme">Light</button>
             <a class="btn" href="#plans">Explore the drawings</a>
         </div>
     </header>
@@ -83,10 +81,10 @@
         </div>
 
         <section class="band" aria-label="Entrance view">
-            <button type="button" data-zoom data-cap="Entrance view at dusk"
-                aria-label="Open image: entrance view at dusk"><img id="parallax" src="img/hero.jpg"
-                    alt="Dusk view of YO NEXUS from the entrance side, its lit glass and stone volumes reflected in wet paving"></button>
-            <p class="cap-s">Entrance view · dusk</p>
+            <button type="button" data-zoom data-cap="Entrance plaza at dusk"
+                aria-label="Open image: entrance plaza at dusk"><img id="parallax" src="img/plaza.jpg"
+                    alt="Dusk view of YO NEXUS from the entrance plaza, its lit stone and glass volumes reflected in wet paving"></button>
+            <p class="cap-s">Entrance plaza · dusk</p>
         </section>
 
         <section class="sec" id="concept" aria-labelledby="t-concept">
@@ -355,25 +353,36 @@
                 </header>
                 <div class="views">
                     <figure class="v v1 rv"><button type="button" data-zoom data-cap="Lotus court — interior view"
-                            aria-label="Open image: lotus court interior"><img src="img/atrium.jpg" loading="lazy"
-                                alt="Interior of the flared lotus court: a lattice of glass and metal rising through the atrium"><span
+                            aria-label="Open image: lotus court"><img src="img/atrium.jpg" loading="lazy"
+                                alt="Interior of the flared lotus court: a lattice of glass and metal rising through the atrium with stairs and walkways around it"><span
                                 class="n">01</span><span class="l"><span>Lotus
                                     court</span><span>View</span></span></button></figure>
                     <figure class="v v2 rv" style="transition-delay:.08s"><button type="button" data-zoom
+                            data-cap="Open workspace" aria-label="Open image: open workspace"><img
+                                src="img/workspace.jpg" loading="lazy"
+                                alt="Open workspace with a long wall of data screens, desks and tall clerestory windows"><span
+                                class="n">02</span><span class="l"><span>Open
+                                    workspace</span><span>View</span></span></button></figure>
+                    <figure class="v v3 rv" style="transition-delay:.16s"><button type="button" data-zoom
                             data-cap="Cinema auditorium" aria-label="Open image: cinema"><img src="img/cinema.jpg"
                                 loading="lazy" alt="Cinema auditorium with teal seating facing a large screen"><span
-                                class="n">02</span><span class="l"><span>Cinema</span><span>View</span></span></button>
+                                class="n">03</span><span class="l"><span>Cinema</span><span>View</span></span></button>
                     </figure>
-                    <figure class="v v3 rv" style="transition-delay:.16s"><button type="button" data-zoom
-                            data-cap="Entrance plaza" aria-label="Open image: entrance plaza"><img src="img/plaza.jpg"
-                                loading="lazy"
-                                alt="Entrance plaza at night with the lit facade, triangular stone base and wet paving"><span
-                                class="n">03</span><span class="l"><span>Entrance
+                    <figure class="v v4 rv"><button type="button" data-zoom data-cap="Main entrance"
+                            aria-label="Open image: main entrance"><img src="img/entrance.jpg" loading="lazy"
+                                alt="Daytime view of the main entrance with its folded triangular facade panels, timber doors and planting"><span
+                                class="n">04</span><span class="l"><span>Main
+                                    entrance</span><span>View</span></span></button></figure>
+                    <figure class="v v5 rv" style="transition-delay:.08s"><button type="button" data-zoom
+                            data-cap="Entrance plaza at dusk" aria-label="Open image: entrance plaza"><img
+                                src="img/plaza.jpg" loading="lazy"
+                                alt="Entrance plaza at dusk with the lit stone facade, steel lattice screen and reflective paving"><span
+                                class="n">05</span><span class="l"><span>Entrance
                                     plaza</span><span>View</span></span></button></figure>
-                    <figure class="v v4 rv"><button type="button" data-zoom data-cap="Aerial view"
+                    <figure class="v v6 rv"><button type="button" data-zoom data-cap="Aerial view"
                             aria-label="Open image: aerial view"><img src="img/aerial.jpg" loading="lazy"
                                 alt="Aerial view of YO NEXUS at night among surrounding neighbourhoods and a canal"><span
-                                class="n">04</span><span class="l"><span>Aerial
+                                class="n">06</span><span class="l"><span>Aerial
                                     view</span><span>View</span></span></button></figure>
                 </div>
             </div>

@@ -16,19 +16,6 @@
   --pad: clamp(20px, 4vw, 48px);
 }
 
-html[data-theme=light] {
-  --bg: #FAF1D8;
-  --bg2: #F1E4BD;
-  --ink: #092C30;
-  --muted: #3B5657;
-  --gold: #7A5C16;
-  --line: rgba(9, 44, 48, .26);
-  --line2: rgba(9, 44, 48, .12);
-  --head: rgba(250, 241, 216, .88);
-  --btn-bg: #092C30;
-  --btn-ink: #FAE6B4;
-}
-
 * {
   box-sizing: border-box
 }
@@ -176,22 +163,6 @@ html.js .rv.in {
   color: var(--gold)
 }
 
-.tbtn {
-  background: none;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  height: 42px;
-  padding: 0 18px;
-  font-size: 12.5px;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  transition: border-color .25s
-}
-
-.tbtn:hover {
-  border-color: var(--gold)
-}
-
 .btn {
   white-space: nowrap;
   display: inline-flex;
@@ -236,7 +207,7 @@ html.js .rv.in {
     display: none
   }
 
-  .hdr .tbtn {
+  .hdr .btn {
     margin-left: auto
   }
 }
@@ -886,6 +857,16 @@ html.js .rv.in {
 }
 
 .v4 {
+  grid-column: 1/7;
+  aspect-ratio: 4/3
+}
+
+.v5 {
+  grid-column: 7/13;
+  aspect-ratio: 4/3
+}
+
+.v6 {
   grid-column: 1/13;
   aspect-ratio: 21/8
 }
@@ -895,7 +876,9 @@ html.js .rv.in {
   .v1,
   .v2,
   .v3,
-  .v4 {
+  .v4,
+  .v5,
+  .v6 {
     grid-column: 1/13;
     grid-row: auto;
     min-height: 0
@@ -905,7 +888,12 @@ html.js .rv.in {
     aspect-ratio: 4/5
   }
 
-  .v4 {
+  .v4,
+  .v5 {
+    aspect-ratio: 16/10
+  }
+
+  .v6 {
     aspect-ratio: 16/9
   }
 }
