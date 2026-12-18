@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>YO NEXUS — Architectural Portfolio</title>
+    <meta name="claude:search"
+        content="Architectural portfolio website for YO NEXUS, an AI technology, research, business and entertainment center inspired by the pyramid and the lotus. Scroll through the concept, design studies, floor plans, elevations, sections and renders, and click any drawing to zoom and pan. Deep teal and cream theme with a light and dark toggle, in the style of a studio portfolio site.">
+    <meta name="theme-color" content="#092C30">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        document.documentElement.classList.add('js');
+        try { var t = localStorage.getItem('yo-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) { }
+    </script>
+</head>
+
+<body id="top">
+
+    <header class="hdr">
+        <div class="wrap">
+            <a class="logo" href="#top" aria-label="YO NEXUS, back to top">
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                    <circle cx="20" cy="20" r="18" />
+                    <circle cx="20" cy="20" r="13" opacity=".6" />
+                    <path d="M20 8 L31 30 H9 Z" />
+                    <path d="M20 30 C14 26 14 20 20 15 C26 20 26 26 20 30Z" opacity=".8" />
+                </svg>
+                <span>YO NEXUS</span></a>
+            <nav class="nav" aria-label="Primary">
+                <a href="#concept">Concept</a><a href="#studies">Studies</a><a href="#plans">Plans</a><a
+                    href="#elevations">Elevations</a><a href="#sections">Sections</a><a href="#views">Views</a>
+            </nav>
+            <button class="tbtn" id="themeBtn" type="button" aria-label="Switch theme">Light</button>
+            <a class="btn" href="#plans">Explore the drawings</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="h1">
+            <svg class="rings" viewBox="-500 -500 1000 1000" fill="none" stroke="currentColor" stroke-width="1"
+                aria-hidden="true">
+                <circle r="90" opacity="1.00" />
+                <circle r="160" opacity="0.92" />
+                <circle r="230" opacity="0.84" />
+                <circle r="300" opacity="0.76" />
+                <circle r="370" opacity="0.68" />
+                <circle r="440" opacity="0.60" />
+                <path d="M0 -200 L190 150 H-190 Z" opacity=".7" />
+                <path d="M0 150 C-90 90 -90 0 0 -70 C90 0 90 90 0 150Z" opacity=".7" />
+            </svg>
+            <div class="wrap">
+                <div class="rv">
+                    <p class="eyebrow">Architectural Design-5 · Section-2</p>
+                    <h1 id="h1">YO NEXUS</h1>
+                    <p class="sub">AI Technology, Research, Business &amp; Entertainment Center</p>
+                    <p class="lede">Research, business and entertainment gathered around one flared lotus court, drawn
+                        from the pyramid and the lotus.</p>
+                    <div class="meta"><span>Yassin Ahmed Said</span><span>Architectural Portfolio</span></div>
+                    <div class="cta"><a class="btn" href="#plans">Explore the drawings</a><a class="btn ghost"
+                            href="#concept">Read the concept</a></div>
+                </div>
+                <figure class="frame rv" style="transition-delay:.12s">
+                    <button type="button" data-zoom data-cap="Lotus court — interior view"
+                        aria-label="Open image: lotus court interior"><img src="img/atrium.jpg"
+                            alt="Interior of the flared lotus court: a lattice of glass and metal rising through the atrium with stairs and balconies around it"></button>
+                    <figcaption>Lotus court · interior</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="track">
+                <div class="grp">
+                    <span>Pyramid</span><i></i><span>Lotus</span><i></i><span>Research</span><i></i><span>Business</span><i></i><span>Entertainment</span><i></i><span>Central
+                        court</span><i></i><span>Folded planes</span><i></i><span>Heritage reimagined</span><i></i>
+                </div>
+                <div class="grp">
+                    <span>Pyramid</span><i></i><span>Lotus</span><i></i><span>Research</span><i></i><span>Business</span><i></i><span>Entertainment</span><i></i><span>Central
+                        court</span><i></i><span>Folded planes</span><i></i><span>Heritage reimagined</span><i></i>
+                </div>
+            </div>
+        </div>
+
+        <section class="band" aria-label="Entrance view">
+            <button type="button" data-zoom data-cap="Entrance view at dusk"
+                aria-label="Open image: entrance view at dusk"><img id="parallax" src="img/hero.jpg"
+                    alt="Dusk view of YO NEXUS from the entrance side, its lit glass and stone volumes reflected in wet paving"></button>
+            <p class="cap-s">Entrance view · dusk</p>
+        </section>
+
+        <section class="sec" id="concept" aria-labelledby="t-concept">
+            <div class="wrap">
+                <header class="sec-head rv"><span class="num" aria-hidden="true">01</span>
+                    <div>
+                        <h2 id="t-concept">Concept</h2>
+                        <p class="sub">Symbolic revival — heritage reimagined</p>
+                    </div>
+                    <div class="rule"><i></i></div>
+                </header>
+                <div class="c-grid">
+                    <div class="rv">
+                        <p class="body-l">YO NEXUS explores the symbolic revival of ancient Egyptian heritage through
+                            contemporary architectural expression.</p>
+                        <p class="body-m">The design abstracts two defining references, the pyramid and the lotus, into
+                            a shared language of geometry and space.</p>
+                    </div>
+                    <div class="c-stack">
+                        <figure class="rv" style="margin:0">
+                            <div class="plate"><button type="button" data-zoom
+                                    data-cap="Concept: from pyramid to architectural expression"
+                                    aria-label="Open diagram: pyramid"><img src="img/pyr.webp"
+                                        alt="Diagram: a pyramid is abstracted to a triangle, transformed into folded planes, and becomes the architectural expression of the building"></button><span
+                                    class="z">Zoom</span></div>
+                            <ul class="steps">
+                                <li>Pyramid</li>
+                                <li>Abstraction</li>
+                                <li>Transformation</li>
+                                <li>Architectural expression</li>
+                            </ul>
+                        </figure>
+                        <figure class="rv" style="margin:0">
+                            <div class="plate"><button type="button" data-zoom
+                                    data-cap="Concept: from lotus to central court"
+                                    aria-label="Open diagram: lotus"><img src="img/lot.webp"
+                                        alt="Diagram: a lotus flower is abstracted to a flared form, becomes a spatial transformation and then the central court"></button><span
+                                    class="z">Zoom</span></div>
+                            <ul class="steps">
+                                <li>Lotus</li>
+                                <li>Abstraction</li>
+                                <li>Spatial transformation</li>
+                                <li>Central court</li>
+                            </ul>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec" id="studies" aria-labelledby="t-studies">
+            <div class="wrap">
+                <header class="sec-head rv"><span class="num" aria-hidden="true">02</span>
+                    <div>
+                        <h2 id="t-studies">Design studies</h2>
+                        <p class="sub">Zoning, entrances and the lotus court</p>
+                    </div>
+                    <div class="rule"><i></i></div>
+                </header>
+                <div class="s-grid">
+                    <article class="card rv">
+                        <div class="plate"><button type="button" data-zoom data-cap="Zoning by activity"
+                                aria-label="Open diagram: zoning"><img src="img/zones.webp"
+                                    alt="Diagram of the five zones: two research and education zones, entertainment, business and the central court joining them"></button>
+                        </div>
+                        <p class="eyebrow">01</p>
+                        <h3>Zoning by activity</h3>
+                        <p class="t">The zones are arranged by activity: research and education occupy the upper parts
+                            of the plan, while entertainment and business occupy the lower parts. The central court
+                            brings them together as a shared meeting space.</p>
+                    </article>
+                    <article class="card rv" style="transition-delay:.1s">
+                        <div class="plate"><button type="button" data-zoom data-cap="Entrances and circulation"
+                                aria-label="Open diagram: entrances"><img src="img/entries.webp"
+                                    alt="Plan diagram showing three entrances and the circulation routes leading to the central court"></button>
+                        </div>
+                        <p class="eyebrow">02</p>
+                        <h3>Entrances and circulation</h3>
+                        <p class="t">Three entrances provide access from different sides of the site. The main
+                            circulation routes lead visitors to the central court, where they can reach the research,
+                            business, and entertainment areas.</p>
+                    </article>
+                    <article class="card rv" style="transition-delay:.2s">
+                        <div class="plate"><button type="button" data-zoom data-cap="The flared lotus court"
+                                aria-label="Open diagram: lotus court"><img src="img/court.webp"
+                                    alt="Section diagram of the flared lotus court passing through the ground, first and second floors with daylight entering from above"></button>
+                        </div>
+                        <p class="eyebrow">03</p>
+                        <h3>The flared lotus court</h3>
+                        <p class="t">The flared lotus court connects the floors and brings daylight into the centre of
+                            the building, creating a shared space that links the different activities.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec" id="plans" aria-labelledby="t-plans">
+            <div class="wrap">
+                <header class="sec-head rv"><span class="num" aria-hidden="true">03</span>
+                    <div>
+                        <h2 id="t-plans">Plans</h2>
+                        <p class="sub">Layout, ground, first and second floor</p>
+                    </div>
+                    <div class="rule"><i></i></div>
+                </header>
+                <div class="tabs" role="tablist" aria-label="Plans">
+                    <button class="tab" role="tab" id="tab-ground" aria-controls="p-ground" aria-selected="true"
+                        data-tab="ground" type="button">Ground floor</button>
+                    <button class="tab" role="tab" id="tab-first" aria-controls="p-first" aria-selected="false"
+                        tabindex="-1" data-tab="first" type="button">First floor</button>
+                    <button class="tab" role="tab" id="tab-second" aria-controls="p-second" aria-selected="false"
+                        tabindex="-1" data-tab="second" type="button">Second floor</button>
+                    <button class="tab" role="tab" id="tab-layout" aria-controls="p-layout" aria-selected="false"
+                        tabindex="-1" data-tab="layout" type="button">Layout</button>
+                </div>
+                <div class="panel rv" role="tabpanel" id="p-ground" aria-labelledby="tab-ground">
+                    <div class="plate plans-plate"><button type="button" data-zoom data-cap="Ground floor plan"
+                            aria-label="Open drawing: ground floor plan"><img src="img/ground.webp"
+                                alt="Ground floor plan with the central court and north arrow"></button><span
+                            class="z">Zoom</span></div>
+                    <div>
+                        <p class="eyebrow">Plan</p>
+                        <h3>Ground Floor</h3>
+                        <p class="lede">Entertainment, exhibition and assembly spaces arranged around the central court.
+                        </p>
+                        <ul class="legend">
+                            <li>Exhibition hall</li>
+                            <li>Food court</li>
+                            <li>Cinema</li>
+                            <li>Gaming center</li>
+                            <li>Conference hall</li>
+                            <li>Central court</li>
+                        </ul>
+                        <button class="btn" type="button" data-open="ground">Open drawing</button>
+                    </div>
+                </div>
+                <div class="panel" role="tabpanel" id="p-first" aria-labelledby="tab-first" hidden>
+                    <div class="plate plans-plate"><button type="button" data-zoom data-cap="First floor plan"
+                            aria-label="Open drawing: first floor plan"><img src="img/first.webp" loading="lazy"
+                                alt="First floor plan with laboratories, cafe bar, open workspaces and the central court"></button><span
+                            class="z">Zoom</span></div>
+                    <div>
+                        <p class="eyebrow">Plan</p>
+                        <h3>First Floor</h3>
+                        <p class="lede">Research and innovation laboratories, workspaces and a café around the central
+                            court.</p>
+                        <ul class="legend">
+                            <li>AI lab</li>
+                            <li>Data Analytics Lab</li>
+                            <li>Research room</li>
+                            <li>Innovation lab</li>
+                            <li>Robotics Lab</li>
+                            <li>Cafe bar</li>
+                            <li>Lab 1 and Lab 2</li>
+                            <li>Open workspaces</li>
+                            <li>Startup office</li>
+                        </ul>
+                        <button class="btn" type="button" data-open="first">Open drawing</button>
+                    </div>
+                </div>
+                <div class="panel" role="tabpanel" id="p-second" aria-labelledby="tab-second" hidden>
+                    <div class="plate plans-plate" style="max-width:560px"><button type="button" data-zoom
+                            data-cap="Second floor plan" aria-label="Open drawing: second floor plan"><img
+                                src="img/second.webp" loading="lazy"
+                                alt="Second floor plan with cloud computing, research meeting, corporate offices, security surveillance and central server"></button><span
+                            class="z">Zoom</span></div>
+                    <div>
+                        <p class="eyebrow">Plan</p>
+                        <h3>Second Floor</h3>
+                        <p class="lede">Computing, research meeting and corporate office spaces.</p>
+                        <ul class="legend">
+                            <li>Cloud computing</li>
+                            <li>Research meeting</li>
+                            <li>Corporate offices</li>
+                            <li>Security surveillance</li>
+                            <li>Central server</li>
+                        </ul>
+                        <button class="btn" type="button" data-open="second">Open drawing</button>
+                    </div>
+                </div>
+                <div class="panel" role="tabpanel" id="p-layout" aria-labelledby="tab-layout" hidden>
+                    <div class="plate plans-plate"><button type="button" data-zoom data-cap="Layout: roof and site plan"
+                            aria-label="Open drawing: layout"><img src="img/layout.webp" loading="lazy"
+                                alt="Roof and site plan: folded roof planes around the central lotus court opening, bordered by planting"></button><span
+                            class="z">Zoom</span></div>
+                    <div>
+                        <p class="eyebrow">Site</p>
+                        <h3>Layout</h3>
+                        <p class="lede">Roof plan set within its landscaped site. The central opening marks the lotus
+                            court.</p>
+                        <ul class="legend">
+                            <li>Folded roof planes</li>
+                            <li>Central lotus court opening</li>
+                            <li>Planted site edge</li>
+                        </ul>
+                        <button class="btn" type="button" data-open="layout">Open drawing</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec" id="elevations" aria-labelledby="t-elev">
+            <div class="wrap">
+                <header class="sec-head rv"><span class="num" aria-hidden="true">04</span>
+                    <div>
+                        <h2 id="t-elev">Elevations</h2>
+                        <p class="sub">North West and East</p>
+                    </div>
+                    <div class="rule"><i></i></div>
+                </header>
+                <div class="stack">
+                    <figure class="rv">
+                        <div class="plate cream pad"><button type="button" data-zoom data-cap="North West Elevation"
+                                aria-label="Open drawing: North West elevation"><img src="img/nw.webp" loading="lazy"
+                                    alt="North West elevation drawing showing the roof planes, lotus canopy and triangular facade panels"></button><span
+                                class="z">Zoom</span></div>
+                        <figcaption class="cap-row"><span>North West Elevation</span><span>Zoom</span></figcaption>
+                    </figure>
+                    <figure class="rv">
+                        <div class="plate cream pad"><button type="button" data-zoom data-cap="East Elevation"
+                                aria-label="Open drawing: East elevation"><img src="img/east.webp" loading="lazy"
+                                    alt="East elevation drawing showing the vertical fins, triangular facade panels and roof planes"></button><span
+                                class="z">Zoom</span></div>
+                        <figcaption class="cap-row"><span>East Elevation</span><span>Zoom</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec" id="sections" aria-labelledby="t-sec">
+            <div class="wrap">
+                <header class="sec-head rv"><span class="num" aria-hidden="true">05</span>
+                    <div>
+                        <h2 id="t-sec">Sections</h2>
+                        <p class="sub">Section A-A and Section B-B</p>
+                    </div>
+                    <div class="rule"><i></i></div>
+                </header>
+                <div class="stack">
+                    <figure class="rv">
+                        <div class="plate pad"><button type="button" data-zoom data-cap="Section A-A"
+                                aria-label="Open drawing: section A-A"><img src="img/aa.webp" loading="lazy"
+                                    alt="Section A-A cutting through the lotus court lattice and the adjoining floors"></button><span
+                                class="z">Zoom</span></div>
+                        <figcaption class="cap-row"><span>Section A-A</span><span>Zoom</span></figcaption>
+                    </figure>
+                    <figure class="rv">
+                        <div class="plate pad"><button type="button" data-zoom data-cap="Section B-B"
+                                aria-label="Open drawing: section B-B"><img src="img/bb.webp" loading="lazy"
+                                    alt="Section B-B cutting through the lotus court lattice, auditorium and surrounding floors"></button><span
+                                class="z">Zoom</span></div>
+                        <figcaption class="cap-row"><span>Section B-B</span><span>Zoom</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec" id="views" aria-labelledby="t-views">
+            <div class="wrap">
+                <header class="sec-head rv"><span class="num" aria-hidden="true">06</span>
+                    <div>
+                        <h2 id="t-views">Views</h2>
+                        <p class="sub">Interior, plaza and aerial</p>
+                    </div>
+                    <div class="rule"><i></i></div>
+                </header>
+                <div class="views">
+                    <figure class="v v1 rv"><button type="button" data-zoom data-cap="Lotus court — interior view"
+                            aria-label="Open image: lotus court interior"><img src="img/atrium.jpg" loading="lazy"
+                                alt="Interior of the flared lotus court: a lattice of glass and metal rising through the atrium"><span
+                                class="n">01</span><span class="l"><span>Lotus
+                                    court</span><span>View</span></span></button></figure>
+                    <figure class="v v2 rv" style="transition-delay:.08s"><button type="button" data-zoom
+                            data-cap="Cinema auditorium" aria-label="Open image: cinema"><img src="img/cinema.jpg"
+                                loading="lazy" alt="Cinema auditorium with teal seating facing a large screen"><span
+                                class="n">02</span><span class="l"><span>Cinema</span><span>View</span></span></button>
+                    </figure>
+                    <figure class="v v3 rv" style="transition-delay:.16s"><button type="button" data-zoom
+                            data-cap="Entrance plaza" aria-label="Open image: entrance plaza"><img src="img/plaza.jpg"
+                                loading="lazy"
+                                alt="Entrance plaza at night with the lit facade, triangular stone base and wet paving"><span
+                                class="n">03</span><span class="l"><span>Entrance
+                                    plaza</span><span>View</span></span></button></figure>
+                    <figure class="v v4 rv"><button type="button" data-zoom data-cap="Aerial view"
+                            aria-label="Open image: aerial view"><img src="img/aerial.jpg" loading="lazy"
+                                alt="Aerial view of YO NEXUS at night among surrounding neighbourhoods and a canal"><span
+                                class="n">04</span><span class="l"><span>Aerial
+                                    view</span><span>View</span></span></button></figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="ftr">
+        <div class="wrap">
+            <div>
+                <p class="big">YO NEXUS</p>
+                <p class="sm" style="margin-top:12px">AI Technology, Research, Business &amp; Entertainment Center</p>
+            </div>
+            <p class="sm">Architectural Design-5<br>Yassin Ahmed Said<br>Section-2</p>
+            <a class="btn ghost" href="#top">Back to top ↑</a>
+            <p class="copy">© 2026 YO NEXUS · Architectural portfolio</p>
+        </div>
+    </footer>
+
+    <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Drawing viewer">
+        <div class="lb-bar">
+            <p class="lb-cap" id="lbCap"></p>
+            <div class="lb-tools"><button type="button" data-z="out" aria-label="Zoom out">−</button><button
+                    type="button" data-z="in" aria-label="Zoom in">+</button><button type="button"
+                    data-z="fit">Fit</button><button type="button" id="lbClose">Close</button></div>
+        </div>
+        <div class="lb-stage" id="lbStage"><img id="lbImg" alt="" draggable="false"></div>
+        <button class="lb-nav prev" type="button" aria-label="Previous">‹</button><button class="lb-nav next"
+            type="button" aria-label="Next">›</button>
+        <p class="lb-hint">Scroll to zoom · drag to pan · arrow keys to browse</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
